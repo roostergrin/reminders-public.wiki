@@ -1,6 +1,6 @@
-Date: 3/05/2018
-Time: 12:30pm
-List of items included in this release:
+Date: 3/05/2018   
+Time: 12:30pm   
+List of items included in this release:   
 ### Features
 * No new features
 ### Bug Fixes:
