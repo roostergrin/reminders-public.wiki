@@ -8,3 +8,12 @@ Time: 10:37am
 * Better parsing of "YES" responses in html emails
 * Daylight Savings bug for Thread OpenChair (not reminders related)
 ---
+Date: 3/05/2018
+Time: 12:30pm
+List of items included in this release:
+Features
+No new features
+Bug Fixes:
+DST issue for message send time
+Recall appointments not being part of 10am time push back
+---
